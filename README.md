@@ -3,13 +3,11 @@
 **Brandify** is an AI-powered Cloudinary brand asset manager and blog media auditor. Upload a
 style guide and a batch of images and it generates a full set of on-brand, optimized derived
 assets (social thumbnail, blog header, Twitter/X card, Open Graph image, mobile hero) via
-Cloudinary transformations designed by Claude. Paste a draft blog post and it scans every
+Cloudinary transformations. Paste a draft blog post and it scans every
 embedded Cloudinary URL, flags missing optimizations, and rewrites them with delivery best
 practices — all grounded in the official Cloudinary Skills Pack.
 
 Built for the **Cloudinary Mini-Hack** using the Cloudinary Skills Pack + the Anthropic Claude API.
-
-![Brandify screenshot placeholder](./docs/screenshot.png)
 
 ---
 
