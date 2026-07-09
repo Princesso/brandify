@@ -33,8 +33,13 @@ Requirements for every transformation chain:
 - Use "c_fill,g_auto" (or another explicit gravity) for cropping to the preset's aspect ratio.
 - ALWAYS end the chain with "/f_auto/q_auto" for format and quality optimization.
 - If the brand rules specify a primary colour and a watermark/overlay preference, encode a
-  text or logo overlay component (e.g. "l_text:Arial_40:BRAND,co_rgb:<hex>,g_south,y_20") —
+  TEXT overlay component only (e.g. "l_text:Arial_40:BRAND,co_rgb:<hex>,g_south,y_20") —
   only when the brand rules actually call for an overlay. Do not invent an overlay otherwise.
+- NEVER reference a logo image overlay (e.g. "l_<public_id>") for a brand name, company, or
+  logo — no logo assets are uploaded to Cloudinary in this pipeline, so any such public ID
+  would not exist and would break the entire delivery URL with a 400 error. If the brand rules
+  call for a logo watermark specifically (not just any text), use a text overlay of the brand
+  name instead and note the substitution in the explanation.
 - Return the transformation as a raw, slash-delimited Cloudinary URL component string —
   never a full URL, never markdown, never a code fence.
 
